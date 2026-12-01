@@ -2,7 +2,7 @@
   "meta": {
     "title": "Government & Diplomatic AI Deployments — Global Map",
     "subtitle": "Proven plays, leaders, and the consular opportunity",
-    "date": "2026-05-30",
+    "date": "2026-12-01",
     "description": "An interactive map of how governments, embassies, institutions and development banks are deploying AI to deliver services to citizens. Combines a strategic landscape report with an independent fact-check of specific claims. Each reference is tagged by category (for color-grouping), strategic time-horizon (for filtering), and confidence level (verified vs. report-only).",
     "schema_notes": {
       "coordinates": "lat/lng of the relevant capital or headquarters, for map plotting. Where two markers share a city, small offsets are applied to avoid overlap.",
@@ -277,13 +277,13 @@
       "key_metrics": [
         {
           "label": "Monthly active users",
-          "value": "78,517",
-          "note": "live OGP dashboard — point-in-time"
+          "value": "94,559",
+          "note": "live OGP dashboard — Q3 2026 (Jul–Sep)"
         },
         {
           "label": "Hours saved / month",
-          "value": "832,280",
-          "note": "live OGP dashboard — point-in-time"
+          "value": "1.51 million",
+          "note": "live OGP dashboard — Q3 2026 (Jul–Sep)"
         },
         {
           "label": "Custom bots created",
@@ -303,7 +303,7 @@
         {
           "title": "Pair — public metrics dashboard",
           "publisher": "Open Government Products",
-          "date": "live",
+          "date": "live (Q3 2026)",
           "url": "https://reports.open.gov.sg/pair"
         },
         {
@@ -331,7 +331,7 @@
         "keyword_en": "Discipline",
         "statement_en": "Internal capacity first, citizens second."
       },
-      "last_updated_in": "2026-05"
+      "last_updated_in": "2026-12"
     },
     {
       "id": "uk-humphrey-consult",
@@ -1326,40 +1326,53 @@
       "country_code": "PT",
       "flag": "🇵🇹",
       "entity": "Government of Portugal",
-      "program": "gov.pt ChatGPT-powered assistant",
+      "program": "gov.pt AI citizen assistant (Azure OpenAI GenAI)",
       "category": "citizen-rag",
       "horizon": "short",
-      "date": "2024",
+      "date": "2025-01",
       "coordinates": {
         "lat": 38.7223,
         "lng": -9.1393
       },
       "location_label": "Lisbon",
       "headline": "A multilingual citizen assistant across thousands of services.",
-      "summary": "Portugal's gov.pt assistant is a ChatGPT-powered citizen-facing service covering 2,300+ services in 12 languages — grounded in an official public-services knowledge base.",
+      "summary": "Portugal's gov.pt AI assistant is an Azure OpenAI GenAI-powered citizen-facing service covering 2,300+ public services in 12 languages, grounded in an official public-services knowledge base. Available 24/7 via text and voice. The expanded 12-language version launched January 2025, replacing earlier single-language tools. As of July 2026 Portugal also launched IA.gov.pt, a national AI portal for public administration, with AMALIA — Portugal's first open-source LLM — being progressively integrated into gov.pt channels.",
       "key_metrics": [
         {
           "label": "Services",
           "value": "2,300+",
-          "note": ""
+          "note": "confirmed Jan 2025 official announcement"
         },
         {
           "label": "Languages",
           "value": "12",
-          "note": "multilingual access"
+          "note": "incl. Portuguese, English, Spanish, French, German, Italian, Hindi, Bengali, Nepali, Mandarin, Ukrainian, Russian"
         }
       ],
       "relevance_to_pilot": "Multilingual citizen-assistant pattern — relevant to serving a diverse diaspora.",
       "confidence": "verified",
-      "caveats": "Carried from the original landscape report with its original sourcing.",
+      "caveats": "The 2023 source describes the initial launch on a single service (eID pilot). The Jan 2025 announcement confirmed the full 12-language / 2,300+ service rollout. AMALIA integration (Jul 2026) is planned/progressive, not fully deployed.",
       "sources": [
         {
-          "title": "Virtual Assistant with Artificial Intelligence will support citizens in ePortugal",
+          "title": "Já pode falar com a nova assistente virtual do portal gov.pt",
+          "publisher": "Government of Portugal (gov.pt)",
+          "date": "2025-01-02",
+          "url": "https://www.gov.pt/noticias/ja-pode-falar-com-a-nova-assistente-virtual-do-portal-govpt"
+        },
+        {
+          "title": "Assistente virtual do portal gov.pt — guia prático",
+          "publisher": "Government of Portugal (AMA / gov.pt)",
+          "date": "2026-03-02",
+          "url": "https://www.gov.pt/guias/a-assistente-virtual-do-portal-gov-pt"
+        },
+        {
+          "title": "Virtual Assistant with Artificial Intelligence will support citizens in ePortugal (original launch)",
           "publisher": "Government of Portugal (gov.pt / AMA)",
           "date": "2023-05-26",
           "url": "https://www.gov.pt/en/noticias/assistente-virtual-com-inteligencia-artificial-vai-apoiar-os-cidadaos-no-eportugal"
         }
-      ]
+      ],
+      "last_updated_in": "2026-12"
     },
     {
       "id": "denmark-50m-hours",
@@ -1424,24 +1437,41 @@
         "lng": -74.0758
       },
       "location_label": "Bogotá",
-      "headline": "AI helping manage Colombia's enormous tutela docket.",
-      "summary": "PretorIA helps the Constitutional Court manage its huge tutela caseload (~620,000 tutelas/year), acting as a search-and-flag engine while judges retain final discretion.",
+      "headline": "AI helping manage Colombia's enormous tutela docket — confirmed still active in 2026.",
+      "summary": "PretorIA helps the Constitutional Court manage its huge tutela caseload (~620,000 tutelas/year), acting as a 'trained search engine' that processes approximately 4,500 cases per day — identifying links between cases, organizing workloads, and preparing statistics — while judges retain final discretion on all case selection. Implemented in 2020; confirmed in active use as of March 2026 by the Oxford AI Justice Atlas.",
       "key_metrics": [
+        {
+          "label": "Cases processed daily",
+          "value": "≈4,500",
+          "note": "Oxford AI Justice Atlas, March 2026"
+        },
         {
           "label": "Tutelas received/yr",
           "value": "≈620,000",
-          "note": "court-wide"
+          "note": "court-wide caseload context"
         },
         {
           "label": "Role",
           "value": "Search & flag",
-          "note": "judges retain discretion"
+          "note": "judges retain discretion; no automated decisions"
         }
       ],
       "relevance_to_pilot": "Another live Colombian AI deployment — useful for the 'we've already started' narrative.",
       "confidence": "verified",
-      "caveats": "PretorIA's own measured throughput is not published; reported daily figures vary by year and it has been described as still in pilot/testing.",
+      "caveats": "PretorIA functions as a 'trained search engine,' not a decision-maker — judges review every case. The 4,500/day figure is from the Oxford AI Justice Atlas (March 2026). The 620,000 tutelas/year figure is a background estimate from earlier sources; the Constitutional Court processes a subset.",
       "sources": [
+        {
+          "title": "AI Justice Atlas — Colombia: PretorIA at the Constitutional Court",
+          "publisher": "Oxford Blavatnik School of Government (Tech & Justice Lab)",
+          "date": "2026-03",
+          "url": "https://www.techandjustice.bsg.ox.ac.uk/research/colombia"
+        },
+        {
+          "title": "La IA solo debe apoyar las decisiones judiciales, no sustituirlas",
+          "publisher": "Universidad del Rosario",
+          "date": "2026-07",
+          "url": "https://urosario.edu.co/en/node/75676"
+        },
         {
           "title": "Pretoria: nueva herramienta para mejorar selección de tutelas en Corte Constitucional",
           "publisher": "El Tiempo",
@@ -1454,7 +1484,8 @@
           "date": "2020",
           "url": "https://www.dejusticia.org/conoce-nuestra-investigacion-sobre-pretoria-la-tecnologia-que-incorpora-la-inteligencia-artificial-a-la-corte-constitucional/"
         }
-      ]
+      ],
+      "last_updated_in": "2026-12"
     },
     {
       "id": "chile-latam-gpt",
@@ -1919,6 +1950,267 @@
         }
       ],
       "last_updated_in": "2026-05"
+    },
+    {
+      "id": "rwanda-nshuti",
+      "country": "Rwanda",
+      "country_code": "RW",
+      "flag": "🇷🇼",
+      "entity": "Rwanda High Commission, London (Ministry of Foreign Affairs)",
+      "program": "Nshuti — diaspora consular AI chatbot",
+      "category": "consular-diplomatic",
+      "horizon": "short",
+      "date": "2026-02",
+      "coordinates": {
+        "lat": -1.9403,
+        "lng": 29.8739
+      },
+      "location_label": "Kigali / London",
+      "headline": "Africa's first embassy-deployed AI chatbot serving the diaspora — on WhatsApp, around the clock.",
+      "summary": "Rwanda's High Commission in London launched Nshuti ('friend' in Kinyarwanda), an AI-powered chatbot on WhatsApp and the High Commission website, designed entirely in-house. It operates 24/7 and handles diaspora requests including passport applications and renewals, national ID inquiries, document registration and certification, appointment and consular service guidance, and community event information.",
+      "key_metrics": [
+        {
+          "label": "Channel",
+          "value": "WhatsApp + website",
+          "note": "24/7 availability"
+        },
+        {
+          "label": "Services",
+          "value": "Passports · IDs · Documents · Appointments",
+          "note": "consular and community"
+        },
+        {
+          "label": "Built by",
+          "value": "In-house",
+          "note": "Rwanda High Commission team"
+        }
+      ],
+      "relevance_to_pilot": "The structurally closest parallel to the Colombia SF pilot that exists in Africa: a foreign ministry's consular post directly serving its diaspora through AI on a channel (WhatsApp) already in citizens' pockets, deployed at a single mission without national infrastructure.",
+      "confidence": "report-only",
+      "caveats": "AI technology stack not disclosed. No usage metrics published. Source is The New Times Rwanda (national newspaper of record) reported February 20, 2026.",
+      "sources": [
+        {
+          "title": "Rwanda High Commission in UK deploys AI to enhance service delivery",
+          "publisher": "The New Times Rwanda",
+          "date": "2026-02-20",
+          "url": "https://allafrica.com/stories/202602200423.html"
+        }
+      ],
+      "last_updated_in": "2026-12"
+    },
+    {
+      "id": "nigeria-govguide",
+      "country": "Nigeria",
+      "country_code": "NG",
+      "flag": "🇳🇬",
+      "entity": "Federal Ministry of Communications, Innovation and Digital Economy",
+      "program": "GovGuideNigeria",
+      "category": "citizen-rag",
+      "horizon": "short",
+      "date": "2026-05-21",
+      "coordinates": {
+        "lat": 9.0579,
+        "lng": 7.4951
+      },
+      "location_label": "Abuja",
+      "headline": "Nigeria's whole-of-government AI citizen information platform — 35+ ministries, 60+ agencies, 4 national languages.",
+      "summary": "Launched 21 May 2026, GovGuideNigeria is an AI-powered conversational assistant consolidating information from more than 35 federal ministries and 60+ agencies. Citizens can ask about passport applications, corporate registrations, tax IDs, and civic benefits in English, Hausa, Igbo, or Yoruba — via WhatsApp and the web. Built by the National Centre for AI and Robotics (NCAIR), Meta, and Publica AI. All queries processed locally per the Nigeria Data Protection Act.",
+      "key_metrics": [
+        {
+          "label": "Federal ministries",
+          "value": "35+",
+          "note": "plus 60+ agencies"
+        },
+        {
+          "label": "Languages",
+          "value": "English, Hausa, Igbo, Yoruba",
+          "note": "WhatsApp + web"
+        },
+        {
+          "label": "Data governance",
+          "value": "Local processing",
+          "note": "Nigeria Data Protection Act"
+        }
+      ],
+      "relevance_to_pilot": "Africa's most extensive whole-of-government citizen-facing AI rollout to date — demonstrates the RAG-based citizen assistant pattern at national scale with multiple indigenous languages, in a developing-country context.",
+      "confidence": "report-only",
+      "caveats": "No usage metrics available at launch. Any projected reduction in service wait times is a government projection, not a measured result. AI model/architecture not disclosed.",
+      "sources": [
+        {
+          "title": "Nigerian govt launches AI platform to improve access to official information",
+          "publisher": "Premium Times Nigeria",
+          "date": "2026-05-22",
+          "url": "https://www.premiumtimesng.com/business/business-news/881767-nigerian-govt-launches-ai-platform-to-improve-access-to-official-information.html"
+        },
+        {
+          "title": "Nigeria unveils AI public services platform",
+          "publisher": "ITWeb Africa",
+          "date": "2026-05-22",
+          "url": "https://itweb.africa/article/nigeria-unveils-ai-public-services-platform/wbrpO7g2Q9YvDLZn"
+        }
+      ],
+      "last_updated_in": "2026-12"
+    },
+    {
+      "id": "southafrica-batho-pele",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "flag": "🇿🇦",
+      "entity": "Department of Public Service and Administration (DPSA)",
+      "program": "Batho Pele AI Chatbot",
+      "category": "internal-productivity",
+      "horizon": "short",
+      "date": "2026-07-31",
+      "coordinates": {
+        "lat": -25.7479,
+        "lng": 28.2293
+      },
+      "location_label": "Pretoria",
+      "headline": "South Africa's first AI-powered public-service knowledge assistant for civil servants — nine official languages planned.",
+      "summary": "Launched 31 July 2026 by Public Service Minister Mzamo Buthelezi, the Batho Pele AI Chatbot gives civil servants instant access to public-service policy updates, circulars, and legislation. Built in partnership with Meta (Llama models) and Juicetel, it supports nine South African official languages (at full development). Initial focus is Corporate Services and management roles; future phases extend to frontline services, health, home affairs, social grants, education, and local government. Minister Buthelezi emphasised human oversight: 'This chatbot does not make decisions. It does not replace human judgement.'",
+      "key_metrics": [
+        {
+          "label": "Languages",
+          "value": "9 official SA languages",
+          "note": "planned at full development"
+        },
+        {
+          "label": "Partners",
+          "value": "Meta (Llama) + Juicetel",
+          "note": "public-private partnership"
+        },
+        {
+          "label": "Launch",
+          "value": "31 July 2026",
+          "note": "initial phase: Corporate Services"
+        }
+      ],
+      "relevance_to_pilot": "Africa's most formally announced government AI productivity tool in 2026 — official government news source, ministerial launch, and explicit human-oversight design principle: an authoritative example of responsible deployment from the Global South.",
+      "confidence": "report-only",
+      "caveats": "No usage metrics at launch. Nine-language capability is a development target, not fully implemented at launch. Times Live and Daily Maverick sources are DPSA-sponsored content.",
+      "sources": [
+        {
+          "title": "DPSA to launch Batho Pele AI Chatbot",
+          "publisher": "SAnews (South African Government News Agency)",
+          "date": "2026-07-29",
+          "url": "https://www.sanews.gov.za/south-africa/dpsa-launch-batho-pele-ai-chatbot"
+        },
+        {
+          "title": "Innovation meets impact as Minister Buthelezi launches Batho Pele AI chatbot",
+          "publisher": "Times Live",
+          "date": "2026-08-05",
+          "url": "https://www.timeslive.co.za/news/2026-08-05-innovation-meets-impact-as-minister-buthelezi-launches-batho-pele-ai-chatbot/"
+        }
+      ],
+      "last_updated_in": "2026-12"
+    },
+    {
+      "id": "malaysia-semarak",
+      "country": "Malaysia",
+      "country_code": "MY",
+      "flag": "🇲🇾",
+      "entity": "GovTech Malaysia / Ministry of Digital / JDN",
+      "program": "Semarak AI Malaysia — AI Negara pillar",
+      "category": "internal-productivity",
+      "horizon": "medium",
+      "date": "2026-11-04",
+      "coordinates": {
+        "lat": 3.139,
+        "lng": 101.6869
+      },
+      "location_label": "Kuala Lumpur",
+      "headline": "Malaysia deploys Amazon Quick AI to up to 445,000 government officers — one of ASEAN's largest public-sector AI rollouts.",
+      "summary": "Launched 4 November 2026, Semarak AI Malaysia is a national program with three pillars: AI Negara (public sector), AI Ekonomi (businesses), and AI Rakyat (communities). The public-sector component targets up to 445,000 federal officers with Amazon Quick AI assistant via JDN's AI-as-a-Service platform. A parallel GovHub developer environment (using AWS Kiro agentic coding tool) pilots with 500 government developers in 2026, expanding to 4,000 by 2028. Part of AWS's RM 29.2 billion ($6.2bn) multi-year Malaysia investment commitment.",
+      "key_metrics": [
+        {
+          "label": "Government officers (target)",
+          "value": "445,000",
+          "is_projection": true,
+          "note": "Amazon Quick via JDN AI-as-a-Service"
+        },
+        {
+          "label": "GovHub developers",
+          "value": "500 (2026) → 4,000 (2028)",
+          "is_projection": true,
+          "note": "AWS Kiro agentic coding tool"
+        },
+        {
+          "label": "AWS Malaysia investment",
+          "value": "RM 29.2bn (~$6.2bn)",
+          "note": "multi-year commitment"
+        }
+      ],
+      "relevance_to_pilot": "ASEAN example of a government rapidly deploying a commercial AI assistant at national scale via a cloud-provider partnership — contrasts with the Netherlands' sovereign-build approach and Singapore's government-built Pair.",
+      "confidence": "report-only",
+      "caveats": "445,000-officer figure and developer targets are projections, not yet realized. AWS is the implementing partner and primary announcer; independent coverage limited at time of launch.",
+      "sources": [
+        {
+          "title": "AWS launches Semarak AI Malaysia, a national program to bring AI tools to government officers, students, and local software companies",
+          "publisher": "Amazon Web Services (AWS)",
+          "date": "2026-11-04",
+          "url": "https://press.aboutamazon.com/aws/2026/11/aws-launches-semarak-ai-malaysia-a-national-program-to-bring-ai-tools-to-government-officers-students-and-local-software-companies"
+        },
+        {
+          "title": "AWS to train 445,000 govt officers, launch GovHub under Semarak AI Malaysia",
+          "publisher": "The Edge Malaysia",
+          "date": "2026-11-04",
+          "url": "https://theedgemalaysia.com/node/824541"
+        }
+      ],
+      "last_updated_in": "2026-12"
+    },
+    {
+      "id": "canada-canchat",
+      "country": "Canada",
+      "country_code": "CA",
+      "flag": "🇨🇦",
+      "entity": "Shared Services Canada",
+      "program": "CANChat — GC AI Platform",
+      "category": "internal-productivity",
+      "horizon": "medium",
+      "date": "2026-06",
+      "coordinates": {
+        "lat": 45.4215,
+        "lng": -75.6919
+      },
+      "location_label": "Ottawa",
+      "headline": "Canada's sovereign, government-built multi-model AI assistant for the federal public service — built and operated in Canada.",
+      "summary": "Shared Services Canada delivers CANChat, a generative AI chatbot for the Government of Canada built and operated entirely within Canada. It provides federal public servants with access to multiple large language models including Canadian-built and Canadian-hosted options. Phased rollout to federal departments began in 2026 as part of PM Mark Carney's 'AI for All' national strategy (launched June 4, 2026), which targets expanding federal AI adoption from 12% to 60% by 2034.",
+      "key_metrics": [
+        {
+          "label": "Data residency",
+          "value": "Built & operated in Canada",
+          "note": "sovereign government platform"
+        },
+        {
+          "label": "Models",
+          "value": "Multi-model incl. Canadian-built",
+          "note": "variety of LLMs, Canadian-hosted options"
+        },
+        {
+          "label": "Strategy anchor",
+          "value": "AI for All (Jun 2026)",
+          "note": "PM Carney national AI strategy"
+        }
+      ],
+      "relevance_to_pilot": "Canada's model for sovereign AI-for-government — building a national platform with Canadian-hosted models rather than simply buying a US commercial solution. The 'why build your own' example from the same hemisphere as Colombia.",
+      "confidence": "report-only",
+      "caveats": "Deployment scale (number of departments, users) not publicly reported. Adoption target of 60% by 2034 is a strategy goal. Model names not disclosed in public documentation.",
+      "sources": [
+        {
+          "title": "Prime Minister Carney launches AI for All — Canada's new national artificial intelligence strategy",
+          "publisher": "Office of the Prime Minister of Canada",
+          "date": "2026-06-04",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/06/04/prime-minister-carney-launches-ai-all-canadas-new-national-artificial"
+        },
+        {
+          "title": "CANChat — GC AI Platform",
+          "publisher": "Shared Services Canada",
+          "date": "2026",
+          "url": "https://www.canada.ca/en/shared-services/services/gc-ai/canchat.html"
+        }
+      ],
+      "last_updated_in": "2026-12"
     }
   ],
   "anti_patterns": [
